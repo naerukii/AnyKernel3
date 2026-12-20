@@ -4,7 +4,7 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=Anymore Kranul
+kernel.string=Lineage Kernel
 do.devicecheck=1
 do.modules=0
 do.systemless=1
@@ -15,7 +15,7 @@ device.name2=bhima
 device.name3=
 device.name4=
 device.name5=
-supported.versions=
+supported.versions=11 - 17
 supported.patchlevels=
 supported.vendorpatchlevels=
 '; } # end properties
